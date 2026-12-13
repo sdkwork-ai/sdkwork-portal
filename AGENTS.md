@@ -647,3 +647,5 @@ node ../sdkwork-specs/tools/sync-agent-frontend-only-no-rust-backend-standard.mj
 The first fails when authored Rust backend surface exists outside an allowlisted
 path; the second fails when this block is out of date.
 <!-- /SDKWORK-FRONTEND-ONLY-NO-RUST-BACKEND-STANDARD: v1 -->
+
+- Certificate/TLS/HTTPS changes: `../sdkwork-specs/CERTIFICATE_SPEC.md`, `../sdkwork-specs/NGINX_SPEC.md`, and `../sdkwork-specs/SDKWORK_WEBSERVER_SPEC.md`; generate and verify with `../sdkwork-specs/bin/cert-generate.sh` and `../sdkwork-specs/bin/cert-verify.sh`.
