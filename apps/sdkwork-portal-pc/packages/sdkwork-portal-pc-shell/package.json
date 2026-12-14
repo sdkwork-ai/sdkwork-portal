@@ -11,7 +11,9 @@
     }
   },
   "dependencies": {
-    "@sdkwork/portal-pc-core": "workspace:*",
+    "@sdkwork/portal-pc-core": "workspace:*"
+  },
+  "peerDependencies": {
     "react": "catalog:"
   }
 }
