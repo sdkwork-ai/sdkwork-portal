@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:1f0a9d8887d44eced4c9419433ab4c8d06d7c656aea68d0abda7219ab6014460",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-portal-backend-sdk",
+  "sdkName": "sdkwork-portal-backend-sdk",
+  "title": "Portal Backend Sdk",
+  "sdkOwner": "sdkwork-portal",
+  "apiAuthority": "sdkwork-portal-backend-api",
+  "apiPrefix": "/backend/v3/api",
+  "surface": "backend-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "dual-token"
+  ],
+  "primaryClient": null,
+  "packageName": "@sdkwork/portal-backend-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/portal-backend-sdk",
+      "transportPackageName": "sdkwork-portal-backend-sdk-generated-typescript",
+      "workspace": "sdkwork-portal-backend-sdk-typescript",
+      "generatedOutput": "sdkwork-portal-backend-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-portal-backend-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/portal-backend-sdk",
+      "status": "materialized",
+      "version": "0.1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "portal.preferences.admin",
+      "tag": "portal",
+      "operations": [
+        {
+          "operationId": "preferences.admin.list",
+          "callPath": "portal.preferences.admin.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/backend/v3/api/portal/preferences",
+          "auth": "dual-token",
+          "summary": "List portal preferences for tenant administration"
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/portal-backend-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-portal-backend-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": []
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
