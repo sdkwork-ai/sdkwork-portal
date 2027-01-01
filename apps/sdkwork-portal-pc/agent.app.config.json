@@ -11,7 +11,7 @@
     "appType": "APP_REACT",
     "versionSource": "package.json",
     "identifiers": {
-      "desktopAppId": "com.sdkwork.portal.pc.desktop",
+      "desktopAppId": "com.sdkwork.portal.pc",
       "containerImage": "registry.sdkwork.com/apps/sdkwork-portal-pc"
     }
   },
